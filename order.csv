@@ -1,0 +1,9 @@
+OrderID,CustomerName,ItemsOrdered,TotalCost,Status
+1,Ansh,Hix2,246.0,Completed
+2,Hi,Hix14,1722.0,Completed
+3,ksa,Hix6,738.0,Pending
+4,yagneshwar,Hix7,861.0,Completed
+5,kapish,"Burgerx14, Dosax7, Pizzax6, French friesx3, Fried ricex8",8440.0,Completed
+6,amith,Fried ricex4,400.0,Pending
+7,amith,Dosax40,6000.0,Pending
+8,amith,Fried ricex27,2700.0,Completed
